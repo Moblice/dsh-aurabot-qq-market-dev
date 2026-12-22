@@ -1,6 +1,6 @@
 # 插件市场构建报告
 
-- 生成时间：2026-12-22T05:47:50.244Z
+- 生成时间：2026-12-22T13:37:24.978Z
 - 收录成功：24
 - 收录人格：2
 - 收录脚本：3
@@ -40,7 +40,7 @@
 | shangxueink/steam-friend-status | 1.0.12 | social | 未审核 |
 | shangxueink/tell-owner | 2.0.2 | social | 未审核 |
 | shangxueink/web-search | 2.0.7 | tool | 未审核 |
-| shangxueink/webqq | 2.0.1 | platform | 未审核 |
+| shangxueink/webqq | 2.0.2 | platform | 未审核 |
 
 ## 已收录脚本
 
